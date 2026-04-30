@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { 
   User, Shield, Bell, Key, CreditCard, 
-  Save, CheckCircle, Smartphone, Globe, 
-  Trash2, Copy, Eye, EyeOff 
+  Save, Trash2, Copy, Eye, EyeOff 
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { useToastStore } from '../store/useToastStore';

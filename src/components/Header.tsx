@@ -1,6 +1,6 @@
 import React from 'react';
 import { useLocation, Link } from 'react-router-dom';
-import { Search, Bell, User, ChevronRight } from 'lucide-react';
+import { Search, Bell, ChevronRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 
 const Header: React.FC = () => {

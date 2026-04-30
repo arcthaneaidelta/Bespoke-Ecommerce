@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { 
   FileText, Folder, Upload, Search, MoreVertical, 
-  Download, Eye, Trash2, ChevronRight, File, 
-  Filter, Plus, Info, Clock, Shield
+  Download, Eye, 
+  Filter, Plus, Clock, Shield, X
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { clsx, type ClassValue } from 'clsx';

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { 
-  Search, Filter, Plus, Grid, List, 
-  MoreHorizontal, Eye, Edit, ChevronRight, X 
+  Grid, List, Search, Filter, Plus, 
+  Eye, Edit, X 
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { PRODUCTS } from '../data/mockData';

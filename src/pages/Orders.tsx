@@ -1,8 +1,7 @@
 import React, { useState } from 'react';
 import { 
-  Search, Filter, Download, MoreHorizontal, 
-  ChevronDown, ChevronUp, ExternalLink, Mail, 
-  Printer, CheckSquare, Square, FileText
+  Search, Download, Printer, CheckSquare, Square, 
+  ChevronDown, ChevronUp, Mail, FileText, ExternalLink 
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ORDERS } from '../data/mockData';

@@ -3,7 +3,7 @@ import {
   BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, 
   ResponsiveContainer, PieChart, Pie, Cell, LineChart, Line 
 } from 'recharts';
-import { Download, Calendar, Filter, TrendingUp, DollarSign, Package, Users } from 'lucide-react';
+import { Download, Calendar, TrendingUp } from 'lucide-react';
 import { ANALYTICS } from '../data/mockData';
 import { motion } from 'framer-motion';
 
@@ -76,7 +76,7 @@ const Analytics: React.FC = () => {
                   paddingAngle={8}
                   dataKey="value"
                 >
-                  {ANALYTICS.categoryDistribution.map((entry, index) => (
+                  {ANALYTICS.categoryDistribution.map((_, index) => (
                     <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
                   ))}
                 </Pie>

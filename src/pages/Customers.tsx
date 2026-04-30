@@ -1,8 +1,8 @@
 import React, { useState } from 'react';
 import { 
-  Users, Search, Filter, Plus, Mail, Phone, 
-  MapPin, Calendar, CreditCard, ChevronRight, X, 
-  MessageSquare, UserCheck, Star, Activity
+  Search, Filter, Plus, Mail, Phone, 
+  ChevronRight, X, 
+  MessageSquare, Star, Activity
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { CUSTOMERS } from '../data/mockData';

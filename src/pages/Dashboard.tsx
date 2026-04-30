@@ -1,11 +1,11 @@
 import React from 'react';
 import { 
   DollarSign, ShoppingBag, Cpu, Users, 
-  ArrowRight, Plus, Download, Filter, Package 
+  ArrowRight, Plus, Download, Package 
 } from 'lucide-react';
 import { 
   AreaChart, Area, XAxis, YAxis, CartesianGrid, 
-  Tooltip, ResponsiveContainer, BarChart, Bar 
+  Tooltip, ResponsiveContainer
 } from 'recharts';
 import StatCard from '../components/StatCard';
 import { ANALYTICS, ORDERS } from '../data/mockData';

@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { 
-  Cpu, Search, Filter, Plus, RefreshCw, 
-  MoreHorizontal, Activity, Shield, HardDrive, Info, X
+  Search, Filter, Plus, RefreshCw, 
+  MoreHorizontal, Activity, Shield, HardDrive
 } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { HARDWARE } from '../data/mockData';
